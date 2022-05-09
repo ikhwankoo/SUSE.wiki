@@ -7,7 +7,6 @@
 
 ## 참고자료
 * 기계번역 : [SUSE Rancher 2.6: 기술 아키텍처 가이드](https://www.098.co.kr/%eb%b2%88%ec%97%ad-suse-rancher-2-6-%ea%b8%b0%ec%88%a0-%ec%95%84%ed%82%a4%ed%85%8d%ec%b2%98-%ea%b0%80%ec%9d%b4%eb%93%9c/)
-* 
 
 ## 관련 사이트 URL
 * [SUSE 교육](https://www.suse.com/training/)
